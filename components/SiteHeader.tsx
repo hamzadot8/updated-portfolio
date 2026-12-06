@@ -68,19 +68,23 @@ export default function SiteHeader() {
         <button
           ref={toggleRef}
           type="button"
-          className="sketch px-4 py-1.5 font-hand font-semibold md:hidden"
+          className="sketch inline-grid px-4 py-1.5 font-hand font-semibold transition-transform duration-150 ease-out active:scale-[0.97] md:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           onClick={() => setOpen((v) => !v)}
         >
-          {open ? "Close" : "Menu"}
+          <span aria-hidden="true" className="invisible col-start-1 row-start-1">
+            Menu
+          </span>
+          <span className="col-start-1 row-start-1">{open ? "Close" : "Menu"}</span>
         </button>
       </div>
 
       <nav
         id="mobile-nav"
         aria-label="Primary"
-        className={`${open ? "block" : "hidden"} border-b border-dashed border-graphite/50 bg-paper px-5 pb-4 md:hidden`}
+        // Overlays the page instead of pushing it down; enters in 200ms, leaves faster.
+        className={`${open ? "block duration-200" : "hidden -translate-y-2 opacity-0 duration-150"} absolute inset-x-0 top-full border-b border-dashed border-graphite/50 bg-paper px-5 pb-4 transition-[opacity,translate,display] ease-out transition-discrete starting:-translate-y-2 starting:opacity-0 md:hidden`}
       >
         {nav.map((item) => (
           <a

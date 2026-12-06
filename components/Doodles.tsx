@@ -27,7 +27,9 @@ function Doodle({ viewBox = "0 0 64 64", className = "", style, children }: Dood
 export function Swoosh(props: DoodleProps) {
   return (
     <Doodle viewBox="0 0 300 24" {...props}>
-      <path className="draw" pathLength={1} d="M4 16c60-9 130-13 200-10 30 1 60 4 92 9M40 21c50-5 120-7 190-3" strokeWidth={3.5} />
+      <path className="draw" pathLength={1} d="M4 16c60-9 130-13 200-10 30 1 60 4 92 9" strokeWidth={3.5} />
+      {/* The second stroke follows the first, the way a hand doubles back. */}
+      <path className="draw" pathLength={1} d="M40 21c50-5 120-7 190-3" strokeWidth={3.5} style={{ "--delay": "600ms" } as CSSProperties} />
     </Doodle>
   );
 }

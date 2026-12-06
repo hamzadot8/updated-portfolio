@@ -97,7 +97,7 @@ function Hero() {
       </div>
 
       <div className="group relative mx-auto w-full max-w-[17rem] md:col-span-5 md:max-w-[20rem] md:self-center">
-        <div className="sketch rotate-2 p-3 pb-4 transition-transform duration-500 ease-out [--sketch-fill:var(--color-card)] group-hover:rotate-0">
+        <div className="sketch rotate-2 p-3 pb-4 transition-transform duration-300 ease-out [--sketch-fill:var(--color-card)] group-hover:rotate-0">
           <span aria-hidden="true" className="absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 -rotate-3 bg-sky/90 [filter:url(#rough)]" />
           <Image
             src={portrait}
@@ -111,8 +111,8 @@ function Hero() {
           <span className="font-hand text-lg -rotate-6">that&apos;s me</span>
           <CurvyArrow className="boil mt-4 h-9 w-12" />
         </div>
-        <Sparkle className="twinkle absolute -top-6 -right-4 size-8 text-coral" />
-        <Sparkle className="twinkle absolute -bottom-4 -left-5 size-5 text-pen [animation-delay:1.2s]" />
+        <Sparkle className="twinkle draw-on-view absolute -top-6 -right-4 size-8 text-coral [--loop-delay:600ms]" />
+        <Sparkle className="twinkle draw-on-view absolute -bottom-4 -left-5 size-5 text-pen [--loop-delay:900ms] [--twinkle-dur:1.6s]" />
       </div>
     </section>
   );
@@ -158,7 +158,7 @@ function Proof() {
               {s.value}
               <Loop
                 className={`absolute inset-0 h-full w-full ${i % 2 ? "text-pen" : "text-coral"}`}
-                style={{ "--delay": `${200 + i * 150}ms` } as CSSProperties}
+                style={{ "--delay": `${[350, 470, 560, 620][i % 4]}ms` } as CSSProperties}
               />
             </dd>
           </div>
@@ -259,7 +259,7 @@ function CaseStudyRow({ study, tilt }: { study: CaseStudy; tilt: string }) {
         <div
           className={`group sketch index-card flex flex-col gap-4 self-start py-6 pr-6 pl-14 transition-transform md:pl-16 duration-300 ease-out hover:rotate-0 md:col-span-5 md:pr-8 ${tilt}`}
         >
-          <Doodle className="wiggle boil size-12 text-pen" />
+          <Doodle className="wiggle boil draw-on-view size-12 text-pen" />
           {study.modules ? (
             <ul className="grid grid-cols-1 gap-x-4 sm:grid-cols-2">
               {study.modules.map((m) => (
@@ -316,7 +316,7 @@ function ProjectCard({ project, tilt }: { project: Project; tilt: string }) {
     <li className="w-[80%] shrink-0 snap-start md:w-auto">
       <a href={project.link} target="_blank" rel="noreferrer" className="group flex h-full flex-col gap-4">
         <div
-          className={`sketch p-2.5 pb-3 transition-transform duration-300 ease-out [--sketch-fill:var(--color-card)] group-hover:-translate-y-1 group-hover:rotate-0 ${tilt}`}
+          className={`sketch p-2.5 pb-3 transition-transform duration-300 ease-out [--sketch-fill:var(--color-card)] group-hover:-translate-y-1 group-hover:rotate-0 group-active:scale-[0.98] group-active:duration-100 ${tilt}`}
         >
           <span aria-hidden="true" className="absolute -top-2.5 left-1/2 z-10 h-5 w-16 -translate-x-1/2 rotate-2 bg-peach/80 [filter:url(#rough)]" />
           <Image
@@ -407,7 +407,7 @@ function Contact() {
           <h2 id="contact-title" className="font-hand text-[clamp(3rem,9vw,5.5rem)] leading-none font-semibold tracking-[-0.02em]">
             Let&apos;s talk
           </h2>
-          <PaperPlane className="float mb-2 size-12 -rotate-6 text-pen md:size-16" />
+          <PaperPlane className="float draw-on-view mb-2 size-12 -rotate-6 text-pen md:size-16" />
         </div>
         <p className="max-w-[40ch] text-xl leading-relaxed md:text-2xl">Got a project, a role, or a question?</p>
         <LinkedInButton large />

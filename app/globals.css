@@ -67,6 +67,9 @@
     border-radius: 18px 6px 22px 8px / 8px 22px 6px 18px;
     background: var(--sketch-fill, transparent);
     filter: url(#rough);
+    transition:
+      background-color 150ms ease,
+      border-color 150ms ease;
     pointer-events: none;
   }
 }
@@ -164,11 +167,14 @@
   100% {
     transform: rotate(0deg);
   }
-  25% {
-    transform: rotate(-8deg);
+  20% {
+    transform: rotate(-10deg);
   }
-  75% {
-    transform: rotate(8deg);
+  45% {
+    transform: rotate(7deg);
+  }
+  70% {
+    transform: rotate(-3deg);
   }
 }
 
@@ -191,21 +197,29 @@
   }
 
   /* Ambient loops stop within 5s (WCAG 2.2.2); hovering a doodle's group
-     wakes it again for as long as the pointer stays. */
+     wakes it again for as long as the pointer stays. The hover loop sits
+     parked (paused, at rest) under the load run, so hover resumes it without
+     a jump and leaving freezes it in place. */
   .boil {
     animation: boil 450ms steps(1) 10;
   }
 
   .twinkle {
     animation:
-      twinkle 2.4s ease-in-out 2,
-      boil 450ms steps(1) 10;
+      twinkle calc(var(--twinkle-dur, 2s) * 0.7) ease-in-out infinite paused,
+      twinkle var(--twinkle-dur, 2s) ease-in-out var(--loop-delay, 0ms) 2,
+      boil 450ms steps(1) var(--loop-delay, 0ms) 8;
   }
 
   .float {
     animation:
+      float 1.8s ease-in-out infinite paused,
       float 2.4s ease-in-out 2,
       boil 450ms steps(1) 10;
+  }
+
+  .wiggle {
+    transform-origin: 50% 90%;
   }
 
   @media (hover: hover) and (pointer: fine) {
@@ -215,13 +229,15 @@
 
     .group:hover .twinkle {
       animation:
-        twinkle 1.4s ease-in-out infinite,
-        boil 450ms steps(1) infinite;
+        twinkle calc(var(--twinkle-dur, 2s) * 0.7) ease-in-out infinite,
+        twinkle var(--twinkle-dur, 2s) ease-in-out var(--loop-delay, 0ms) 2,
+        boil 450ms steps(1) var(--loop-delay, 0ms) infinite;
     }
 
     .group:hover .float {
       animation:
         float 1.8s ease-in-out infinite,
+        float 2.4s ease-in-out 2,
         boil 450ms steps(1) infinite;
     }
 
@@ -238,9 +254,10 @@
     scroll-behavior: auto;
   }
 
+  /* Movement snaps; colour still fades. */
   *,
   *::before,
   *::after {
-    transition-duration: 0s !important;
+    transition-property: color, background-color, border-color, text-decoration-color, opacity !important;
   }
 }
