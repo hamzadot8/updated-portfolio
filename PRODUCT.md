@@ -28,7 +28,7 @@ Breadth backed by measured outcomes: identity-verification SDKs that verified 1M
 
 ## Brand Commitments
 
-- Name: Muhammad Hamza. The portrait `public/me.png` and the project screenshots in `public/` stay.
+- Name: Muhammad Hamza. The portrait `public/portrait.jpg` (Hamza's chosen photo, by the river) and the project screenshots in `public/` stay.
 - Pinned by Hamza: "the website should look hand-drawn or it should give the look of a hand-drawn website with pretty cute animations on those doodles". Professional first, playful second.
 - No green and no yellow in the palette. The brutalist and truck-art looks are rejected.
 - Doodles are drawn for this site; nothing is copied from thedoodlelibrary.com, which is inspiration only.

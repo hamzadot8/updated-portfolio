@@ -34,7 +34,7 @@ import {
   type CaseStudy,
   type Project,
 } from "@/lib/data";
-import portrait from "@/public/me.png";
+import portrait from "@/public/portrait.jpg";
 
 export default function Home() {
   return (
