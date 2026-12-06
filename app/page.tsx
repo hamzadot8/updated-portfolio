@@ -85,10 +85,6 @@ function Hero() {
             for one of Qatar&apos;s largest chains, and real-time surveillance
             software.
           </p>
-          <p className="label mt-6 flex items-center gap-2">
-            <span className="size-2 bg-signal" aria-hidden="true" />
-            Now: Software Engineer at {profile.current}
-          </p>
         </div>
         <div className="grid grid-cols-2 border-t-2 border-ink md:col-span-5 md:border-t-0 md:border-l-2">
           <a
@@ -310,7 +306,7 @@ function Experience() {
     <section id="experience" className="border-b-2 border-ink">
       <SectionHead index="03" title="Experience" aside="2023 — Now" />
       <ol>
-        {jobs.map((job, i) => (
+        {jobs.map((job) => (
           <li
             key={job.company}
             className="grid gap-6 border-b-2 border-ink p-4 md:grid-cols-12 md:gap-8 md:p-8"
@@ -320,7 +316,6 @@ function Experience() {
               {(job.note || job.location) && (
                 <p className="label text-mute">{job.note ?? job.location}</p>
               )}
-              {i === 0 && <span className="label mt-1 bg-signal px-2 py-0.5">Now</span>}
             </div>
 
             <ul className="flex flex-col gap-3 md:col-span-4">
@@ -333,20 +328,16 @@ function Experience() {
             </ul>
 
             <div className="flex flex-col gap-5 md:col-span-5">
-              {job.points.length > 0 ? (
-                <ul className="space-y-2">
-                  {job.points.map((point) => (
-                    <li key={point} className="grid grid-cols-[1.25rem_1fr] leading-relaxed">
-                      <span className="text-signal" aria-hidden="true">
-                        —
-                      </span>
-                      {point}
-                    </li>
-                  ))}
-                </ul>
-              ) : (
-                <p className="leading-relaxed text-mute">Joined in August 2026.</p>
-              )}
+              <ul className="space-y-2">
+                {job.points.map((point) => (
+                  <li key={point} className="grid grid-cols-[1.25rem_1fr] leading-relaxed">
+                    <span className="text-signal" aria-hidden="true">
+                      —
+                    </span>
+                    {point}
+                  </li>
+                ))}
+              </ul>
               {job.stack.length > 0 && <Chips items={job.stack} />}
             </div>
           </li>

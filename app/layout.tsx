@@ -45,7 +45,6 @@ const jsonLd = {
   email: `mailto:${profile.email}`,
   address: { "@type": "PostalAddress", addressLocality: "Islamabad", addressCountry: "PK" },
   alumniOf: "National University of Sciences and Technology (NUST)",
-  worksFor: { "@type": "Organization", name: profile.current },
   sameAs: [links.linkedin, links.github],
 };
 

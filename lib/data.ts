@@ -16,7 +16,6 @@ export const profile = {
   name: "Muhammad Hamza",
   headline: "Polyglot Software Engineer",
   location: "Islamabad, PK",
-  current: "Volga Partners",
   email: "muhammadhamzam1486@gmail.com",
 };
 
@@ -162,12 +161,6 @@ export type Job = {
 };
 
 export const jobs: Job[] = [
-  {
-    company: "Volga Partners",
-    roles: [{ title: "Software Engineer", period: "Aug 2026 — Present" }],
-    points: [],
-    stack: [],
-  },
   {
     company: "Cowlar Design Studio",
     note: "Cowlar, YC W17",
