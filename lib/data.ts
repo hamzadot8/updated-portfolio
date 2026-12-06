@@ -46,7 +46,6 @@ export const stack = [
   "PostgreSQL",
   "Redis",
   "AWS",
-  "Kubernetes",
   "Docker",
   "Azure",
   "Vue.js",
