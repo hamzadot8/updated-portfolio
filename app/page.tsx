@@ -82,11 +82,12 @@ function Hero() {
           </p>
         </div>
         <p className="max-w-[54ch] text-lg leading-relaxed md:text-xl">
-          Curiosity took me from iOS to full-stack web, backend systems and
-          ML. These days I build AI agents and LLM document pipelines, end to
-          end. Before that I shipped identity-verification SDKs, a retail
-          platform for one of Qatar&apos;s largest chains, and real-time
-          surveillance software.
+          I build AI agents that read documents, call tools and know when to
+          hand a decision to a person. I got here the long way: iOS first,
+          then full-stack web, backend systems and ML. Along the way I shipped
+          identity-verification SDKs that have verified over a million
+          identities, a retail platform for one of Qatar&apos;s largest chains,
+          and real-time surveillance software.
         </p>
         <div className="flex flex-wrap items-center gap-x-7 gap-y-4 pt-2">
           <LinkedInButton />
