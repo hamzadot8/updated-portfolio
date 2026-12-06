@@ -31,7 +31,7 @@ export default async function Image() {
           <span style={{ background: colors.peach, padding: "0 12px" }}>{profile.headline}</span>
         </div>
         <div style={{ display: "flex", marginTop: 20, fontSize: 32, color: colors.pen }}>
-          iOS SDKs · Full-stack platforms · ML systems · {profile.location}
+          AI agents · Full-stack platforms · iOS SDKs · {profile.location}
         </div>
       </div>
     ),

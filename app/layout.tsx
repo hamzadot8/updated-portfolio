@@ -18,13 +18,13 @@ const shantell = Shantell_Sans({
 
 const title = `${profile.name} — ${profile.headline}`;
 const description =
-  "Muhammad Hamza is a polyglot software engineer in Islamabad building iOS SDKs, full-stack web platforms and ML systems.";
+  "Muhammad Hamza is a polyglot software engineer in Islamabad building AI agents, LLM document pipelines, full-stack web platforms and iOS SDKs.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
-  keywords: ["Muhammad Hamza", "Software Engineer", "Portfolio", "iOS", "Next.js", "Go", "NUST"],
+  keywords: ["Muhammad Hamza", "Software Engineer", "Portfolio", "AI Agents", "LLM", "Python", "Next.js", "iOS", "NUST"],
   authors: [{ name: profile.name, url: siteUrl }],
   alternates: { canonical: "/" },
   openGraph: { type: "profile", url: "/", title, description, siteName: profile.name },

@@ -25,6 +25,7 @@ Breadth backed by measured outcomes: identity-verification SDKs that verified 1M
 - Hamza is working on a stealth project and has no current employer to name. The site must not state one.
 - Sections in scope: hero, stats, stack, selected work, side projects, experience (Cowlar, truID, Sentinel AI), education, certifications, contact.
 - Copy stays as written apart from the Volga removal, unless a copy skill flags a defect.
+- Current work (AI agents, LLM document pipelines) is under NDA: describe it only in generic terms. Never name the products, clients, companies or domains behind it.
 
 ## Brand Commitments
 
