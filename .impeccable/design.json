@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T20:44:54+00:00",
+  "title": "Design System: Muhammad Hamza",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Sketchbook Paper",
+        "canonical": "oklch(98.5% 0.004 91.4)",
+        "tonalRamp": [
+          "oklch(15% 0.002 91.4)",
+          "oklch(27% 0.003 91.4)",
+          "oklch(39% 0.004 91.4)",
+          "oklch(51% 0.004 91.4)",
+          "oklch(63% 0.004 91.4)",
+          "oklch(75% 0.003 91.4)",
+          "oklch(85% 0.002 91.4)",
+          "oklch(95% 0.001 91.4)"
+        ]
+      },
+      "paper-deep": {
+        "role": "neutral",
+        "displayName": "Paper Shade",
+        "canonical": "oklch(95.6% 0.01 87.5)",
+        "tonalRamp": [
+          "oklch(15% 0.005 87.5)",
+          "oklch(27% 0.007 87.5)",
+          "oklch(39% 0.009 87.5)",
+          "oklch(51% 0.01 87.5)",
+          "oklch(63% 0.01 87.5)",
+          "oklch(75% 0.009 87.5)",
+          "oklch(85% 0.006 87.5)",
+          "oklch(95% 0.003 87.5)"
+        ]
+      },
+      "card-white": {
+        "role": "neutral",
+        "displayName": "Card Stock White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0.0 0)",
+          "oklch(27% 0.0 0)",
+          "oklch(39% 0.0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0.0 0)",
+          "oklch(85% 0.0 0)",
+          "oklch(95% 0.0 0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(23.2% 0.006 78.2)",
+        "tonalRamp": [
+          "oklch(15% 0.003 78.2)",
+          "oklch(27% 0.005 78.2)",
+          "oklch(39% 0.006 78.2)",
+          "oklch(51% 0.006 78.2)",
+          "oklch(63% 0.006 78.2)",
+          "oklch(75% 0.005 78.2)",
+          "oklch(85% 0.003 78.2)",
+          "oklch(95% 0.002 78.2)"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "oklch(44.4% 0.012 81.8)",
+        "tonalRamp": [
+          "oklch(15% 0.005 81.8)",
+          "oklch(27% 0.009 81.8)",
+          "oklch(39% 0.011 81.8)",
+          "oklch(51% 0.012 81.8)",
+          "oklch(63% 0.012 81.8)",
+          "oklch(75% 0.01 81.8)",
+          "oklch(85% 0.007 81.8)",
+          "oklch(95% 0.003 81.8)"
+        ]
+      },
+      "pen": {
+        "role": "primary",
+        "displayName": "Ballpoint Blue",
+        "canonical": "oklch(48.1% 0.194 266.3)",
+        "tonalRamp": [
+          "oklch(15% 0.087 266.3)",
+          "oklch(27% 0.146 266.3)",
+          "oklch(39% 0.184 266.3)",
+          "oklch(51% 0.194 266.3)",
+          "oklch(63% 0.194 266.3)",
+          "oklch(75% 0.165 266.3)",
+          "oklch(85% 0.107 266.3)",
+          "oklch(95% 0.049 266.3)"
+        ]
+      },
+      "coral": {
+        "role": "secondary",
+        "displayName": "Doodle Coral",
+        "canonical": "oklch(64.5% 0.167 35.5)",
+        "tonalRamp": [
+          "oklch(15% 0.075 35.5)",
+          "oklch(27% 0.125 35.5)",
+          "oklch(39% 0.159 35.5)",
+          "oklch(51% 0.167 35.5)",
+          "oklch(63% 0.167 35.5)",
+          "oklch(75% 0.142 35.5)",
+          "oklch(85% 0.092 35.5)",
+          "oklch(95% 0.042 35.5)"
+        ]
+      },
+      "peach": {
+        "role": "tertiary",
+        "displayName": "Highlighter Peach",
+        "canonical": "oklch(91.1% 0.049 43.5)",
+        "tonalRamp": [
+          "oklch(15% 0.022 43.5)",
+          "oklch(27% 0.037 43.5)",
+          "oklch(39% 0.047 43.5)",
+          "oklch(51% 0.049 43.5)",
+          "oklch(63% 0.049 43.5)",
+          "oklch(75% 0.042 43.5)",
+          "oklch(85% 0.027 43.5)",
+          "oklch(95% 0.012 43.5)"
+        ]
+      },
+      "sky": {
+        "role": "tertiary",
+        "displayName": "Washi Sky",
+        "canonical": "oklch(91.7% 0.04 270.0)",
+        "tonalRamp": [
+          "oklch(15% 0.018 270.0)",
+          "oklch(27% 0.03 270.0)",
+          "oklch(39% 0.038 270.0)",
+          "oklch(51% 0.04 270.0)",
+          "oklch(63% 0.04 270.0)",
+          "oklch(75% 0.034 270.0)",
+          "oklch(85% 0.022 270.0)",
+          "oklch(95% 0.01 270.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name in the hero, Let's talk, and the 404 numeral."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles, each with a coral squiggle beneath."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Case-study, company and project names."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Proof stats circled in pen and highlighted case-study metrics."
+      },
+      "note": {
+        "displayName": "Note",
+        "purpose": "Handwritten asides, index-card lists, button labels, mobile menu."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The highlighted headline under the name."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Intros and summaries at prose width."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tags and project-kind labels."
+      }
+    },
+    "shadows": [],
+    "filters": [
+      {
+        "name": "rough",
+        "value": "feTurbulence fractalNoise baseFrequency 0.035 numOctaves 2 seed 7 + feDisplacementMap scale 3.5",
+        "purpose": "Roughens every sketch outline, rule, tape strip and doodle into a pen line."
+      },
+      {
+        "name": "rough-2",
+        "value": "same, seed 19",
+        "purpose": "Second boil frame."
+      },
+      {
+        "name": "rough-3",
+        "value": "same, seed 31",
+        "purpose": "Third boil frame."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "House curve for state changes and stroke drawing."
+      },
+      {
+        "name": "draw",
+        "value": "900ms ease-out, delay var(--delay, 300ms); scroll-driven (entry 25% to cover 40%) below the fold",
+        "purpose": "Strokes draw themselves."
+      },
+      {
+        "name": "boil",
+        "value": "450ms steps(1) infinite",
+        "purpose": "Cycles the roughen seed so doodles shimmer."
+      },
+      {
+        "name": "twinkle",
+        "value": "2.6s ease-in-out infinite",
+        "purpose": "Sparkles scale to 0.7 and turn 25deg."
+      },
+      {
+        "name": "float",
+        "value": "3.6s ease-in-out infinite",
+        "purpose": "Paper plane drifts 5px right, 8px up."
+      },
+      {
+        "name": "wiggle",
+        "value": "500ms ease-in-out, on card hover with a fine pointer",
+        "purpose": "Subject doodles rock +/-8deg."
+      },
+      {
+        "name": "marker-in",
+        "value": "700ms ease-out, 700ms delay",
+        "purpose": "Hero highlighter sweeps in."
+      },
+      {
+        "name": "tilt-settle",
+        "value": "150ms (button), 300ms (cards), 500ms (portrait) ease-out",
+        "purpose": "Tilted props straighten on hover."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "All keyframe motion is off and transitions are 0s; strokes render complete."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one ink-filled call to action, Connect on LinkedIn.",
+      "html": "<svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\"><filter id=\"rough\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"3.5\"/></filter></svg><a class=\"ds-btn-primary\" href=\"#\">Connect on LinkedIn<svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"transform:rotate(-45deg);filter:url(#rough)\"><path d=\"M3 12.5c6-.5 11-.5 17 0M14 6c2 3 4 5 6 6.5-2 1.5-4 3.5-6 6.5\"/></svg></a>",
+      "css": ".ds-btn-primary{position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:10px;}.ds-btn-primary::before{content:'';position:absolute;inset:0;z-index:-1;border:2px solid var(--sketch-color,var(--color-ink,#1f1d1a));border-radius:18px 6px 22px 8px/8px 22px 6px 18px;background:var(--sketch-fill,transparent);filter:url(#rough);pointer-events:none;}.ds-btn-primary:focus-visible{outline:2px dashed #2b4fc9;outline-offset:4px;border-radius:6px;}.ds-btn-primary{--sketch-color:#1f1d1a;--sketch-fill:#1f1d1a;color:#fbfaf7;font-family:'Shantell Sans',Figtree,cursive;font-variation-settings:'INFM' 60;font-weight:600;font-size:1.125rem;padding:14px 24px;text-decoration:none;transition:transform 150ms cubic-bezier(0.23,1,0.32,1);}.ds-btn-primary:hover{--sketch-color:#2b4fc9;--sketch-fill:#2b4fc9;transform:rotate(-1deg);}.ds-btn-primary:active{transform:scale(0.97);}"
+    },
+    {
+      "name": "Sketch Button",
+      "kind": "button",
+      "refersTo": "button-sketch",
+      "description": "Secondary outlined action such as Copy email or the mobile Menu toggle.",
+      "html": "<svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\"><filter id=\"rough\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"3.5\"/></filter></svg><button class=\"ds-btn-sketch\" type=\"button\">Copy email</button>",
+      "css": ".ds-btn-sketch{position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:10px;}.ds-btn-sketch::before{content:'';position:absolute;inset:0;z-index:-1;border:2px solid var(--sketch-color,var(--color-ink,#1f1d1a));border-radius:18px 6px 22px 8px/8px 22px 6px 18px;background:var(--sketch-fill,transparent);filter:url(#rough);pointer-events:none;}.ds-btn-sketch:focus-visible{outline:2px dashed #2b4fc9;outline-offset:4px;border-radius:6px;}.ds-btn-sketch{background:none;border:0;color:#1f1d1a;font-family:Figtree,ui-sans-serif,system-ui,sans-serif;font-weight:600;font-size:1rem;padding:4px 12px;cursor:pointer;}.ds-btn-sketch:hover{--sketch-fill:#ffd8c8;}"
+    },
+    {
+      "name": "Scribble Link",
+      "kind": "custom",
+      "refersTo": "scribble-link",
+      "description": "Inline link with a coral wavy underline that settles flat and turns blue on hover.",
+      "html": "<a class=\"ds-scribble\" href=\"#\">See the work</a>",
+      "css": ".ds-scribble{font-family:Figtree,ui-sans-serif,system-ui,sans-serif;font-weight:600;font-size:1.125rem;color:#1f1d1a;text-decoration:underline wavy #e0603f 1.5px;text-underline-offset:5px;transition:color 150ms cubic-bezier(0.23,1,0.32,1);}.ds-scribble:hover{text-decoration-style:solid;color:#2b4fc9;}.ds-scribble:focus-visible{outline:2px dashed #2b4fc9;outline-offset:4px;border-radius:6px;}"
+    },
+    {
+      "name": "Tag",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Stack and skill label in a quiet graphite sketch outline.",
+      "html": "<svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\"><filter id=\"rough\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"3.5\"/></filter></svg><span class=\"ds-tag\">Swift</span> <span class=\"ds-tag\">Go</span>",
+      "css": ".ds-tag{position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:10px;}.ds-tag::before{content:'';position:absolute;inset:0;z-index:-1;border:2px solid var(--sketch-color,var(--color-ink,#1f1d1a));border-radius:18px 6px 22px 8px/8px 22px 6px 18px;background:var(--sketch-fill,transparent);filter:url(#rough);pointer-events:none;}.ds-tag:focus-visible{outline:2px dashed #2b4fc9;outline-offset:4px;border-radius:6px;}.ds-tag{--sketch-color:color-mix(in oklab,#57534c 45%,transparent);color:#57534c;font-family:Figtree,ui-sans-serif,system-ui,sans-serif;font-size:0.875rem;padding:4px 12px;margin:0 4px;}"
+    },
+    {
+      "name": "Highlighter",
+      "kind": "custom",
+      "refersTo": "marker",
+      "description": "Peach (or sky) band behind a key phrase, clipped per line.",
+      "html": "<p class=\"ds-lead\"><span class=\"ds-marker\">Polyglot Software Engineer</span></p>",
+      "css": ".ds-lead{font-family:Figtree,ui-sans-serif,system-ui,sans-serif;font-weight:600;font-size:1.5rem;color:#1f1d1a;}.ds-marker{background-image:linear-gradient(100deg,transparent 2%,#ffd8c8 4%,#ffd8c8 96%,transparent 98%);background-size:100% 0.62em;background-position:0 88%;background-repeat:no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-inline:0.12em;}"
+    },
+    {
+      "name": "Index Card",
+      "kind": "card",
+      "refersTo": "index-card",
+      "description": "Ruled white card beside each case study, tilted and straightening on hover.",
+      "html": "<svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\"><filter id=\"rough\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"3.5\"/></filter></svg><div class=\"ds-index\"><p class=\"ds-index-metric\"><span>1M+</span></p><p class=\"ds-index-label\">identities verified</p></div>",
+      "css": ".ds-index{position:relative;isolation:isolate;display:block;width:280px;}.ds-index::before{content:'';position:absolute;inset:0;z-index:-1;border:2px solid var(--sketch-color,var(--color-ink,#1f1d1a));border-radius:18px 6px 22px 8px/8px 22px 6px 18px;background:var(--sketch-fill,transparent);filter:url(#rough);pointer-events:none;}.ds-index{--sketch-fill:linear-gradient(90deg,transparent 3rem,color-mix(in oklab,#e0603f 45%,transparent) 3rem calc(3rem + 1.5px),transparent 0),repeating-linear-gradient(transparent 0 calc(2rem - 1px),color-mix(in oklab,#2b4fc9 18%,transparent) calc(2rem - 1px) 2rem),white;padding:24px 24px 24px 64px;transform:rotate(-1deg);transition:transform 300ms cubic-bezier(0.23,1,0.32,1);}.ds-index:hover{transform:rotate(0deg);}.ds-index-metric{font-family:'Shantell Sans',Figtree,cursive;font-variation-settings:'INFM' 60;font-weight:700;font-size:4rem;line-height:1;margin:0;color:#1f1d1a;}.ds-index-metric span{background-image:linear-gradient(100deg,transparent 2%,#ffd8c8 4%,#ffd8c8 96%,transparent 98%);background-size:100% 0.62em;background-position:0 88%;background-repeat:no-repeat;}.ds-index-label{font-family:'Shantell Sans',Figtree,cursive;font-variation-settings:'INFM' 60;font-size:1.125rem;line-height:2rem;color:#57534c;margin:8px 0 0;}"
+    },
+    {
+      "name": "Taped Photo Frame",
+      "kind": "card",
+      "refersTo": "photo-frame",
+      "description": "White frame with a washi tape strip, holding the portrait and project screenshots.",
+      "html": "<svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\"><filter id=\"rough\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"3.5\"/></filter></svg><div class=\"ds-frame\"><span class=\"ds-tape\"></span><div class=\"ds-photo\"></div></div>",
+      "css": ".ds-frame{position:relative;isolation:isolate;display:block;width:220px;}.ds-frame::before{content:'';position:absolute;inset:0;z-index:-1;border:2px solid var(--sketch-color,var(--color-ink,#1f1d1a));border-radius:18px 6px 22px 8px/8px 22px 6px 18px;background:var(--sketch-fill,transparent);filter:url(#rough);pointer-events:none;}.ds-frame{--sketch-fill:white;padding:10px 10px 12px;transform:rotate(2deg);transition:transform 500ms cubic-bezier(0.23,1,0.32,1);}.ds-frame:hover{transform:rotate(0deg);}.ds-tape{position:absolute;top:-12px;left:50%;width:96px;height:24px;transform:translateX(-50%) rotate(-3deg);background:rgb(217 227 255 / 0.9);filter:url(#rough);}.ds-photo{aspect-ratio:4/5;background:#f3f0e9;}"
+    },
+    {
+      "name": "Desktop Nav",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Figtree links; the current section sweeps a peach highlighter in.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"true\">Work</a><a href=\"#\">Projects</a><a href=\"#\">Experience</a><a href=\"#\">Contact</a></nav>",
+      "css": ".ds-nav{display:flex;gap:8px;}.ds-nav a{font-family:Figtree,ui-sans-serif,system-ui,sans-serif;font-weight:500;color:#1f1d1a;text-decoration:none;padding:4px 8px;background-image:linear-gradient(100deg,transparent 2%,#ffd8c8 4%,#ffd8c8 96%,transparent 98%);background-size:0% 0.62em;background-position:0 88%;background-repeat:no-repeat;transition:background-size 200ms cubic-bezier(0.23,1,0.32,1),color 200ms cubic-bezier(0.23,1,0.32,1);}.ds-nav a:hover{color:#2b4fc9;}.ds-nav a[aria-current]{background-size:100% 0.62em;}.ds-nav a:focus-visible{outline:2px dashed #2b4fc9;outline-offset:4px;border-radius:6px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Engineer's Sketchbook",
+    "overview": "**Creative North Star: \"The Engineer's Sketchbook\"**\n\nThe site is a page from a working sketchbook: warm off-white paper, ink and graphite text, a blue ballpoint for notes, coral for doodles, a peach highlighter behind the phrases that matter. Every outline is a plain CSS box whose border runs through an SVG turbulence filter, so it wobbles like a pen line while the content inside stays crisp. Doodles are authored line SVGs drawn for this site, and they move a little: strokes draw themselves, sparkles twinkle, the paper plane floats, and every continuously animated doodle \"boils\" by cycling the roughen seed like frames of hand-drawn animation.\n\nProfessional first, playful second. The handwriting face carries names, headings, figures and margin notes; a clean sans carries everything a recruiter reads through. Containers rest slightly tilted and straighten under the pointer, photos are held on with washi tape, and proof figures are circled in pen. Density is generous: wide section spacing, one column of reading at prose width, and a 12-column grid that splits into 7/5 or 4/8 at desktop.\n\nThe world refuses the dark dev-portfolio, the brutalist grid, and the earlier truck-art look. No green and no yellow appear anywhere.",
+    "keyCharacteristics": [
+      "Pen-drawn outlines: CSS boxes roughened by an SVG `feTurbulence` + `feDisplacementMap` filter (`#rough`, with `#rough-2` and `#rough-3` as alternate seeds).",
+      "Two hands: Shantell Sans (informal axis 60) for what a person would write, Figtree for what a person reads through.",
+      "Two pens: blue ballpoint for notes, icons and hover; coral for underlines, loops and doodles.",
+      "Paper props instead of shadows: tilt, washi tape, white card stock, ruled index cards, highlighter.",
+      "Small, looping doodle motion, all of it off under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The Two Pens Rule",
+        "body": "Blue is the note-taking pen (icons, annotations, hover); coral is the doodling pen (underlines, loops, squiggles). Neither colors a paragraph.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Green, No Yellow Rule",
+        "body": "The palette never adds a green or a yellow, including as a status or success color. This is a brand commitment.",
+        "section": "colors"
+      },
+      {
+        "name": "The Highlighter Rule",
+        "body": "Peach (or sky) sits behind a phrase as a band 0.62em tall at 88% of the line, clipped per line when it wraps. It is never a full block fill behind text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Hands Rule",
+        "body": "Anything a person would write by hand (names, headings, figures, notes, button labels) is Shantell; anything a person reads through (paragraphs, metadata, tags, nav links) is Figtree. Shantell always comes with its informal axis set to 60.",
+        "section": "typography"
+      },
+      {
+        "name": "The Pasted-Paper Rule",
+        "body": "A container gains presence by being a different paper (white, sky, ruled) and by sitting at an angle, never by a drop shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Drawn Edge Rule",
+        "body": "A container's edge is always the roughened sketch outline. A crisp CSS border on a card, button or tag breaks the world.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Resting Tilt Rule",
+        "body": "Cards and frames rest at -1, 1 or 0.5 degrees (the portrait at 2) and straighten to 0 under the pointer.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Boil Rule",
+        "body": "A doodle that moves continuously also boils; the shimmer is what makes motion read as hand-drawn animation rather than a sliding graphic.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do outline every card, button and tag with the roughened sketch outline, and set fill and outline color through the sketch color and fill variables.",
+      "Do draw new icons as line SVGs on the shared doodle grammar (2.25 stroke, round caps and joins, `currentColor`, `#rough` filter), drawn for this site.",
+      "Do keep Shantell for names, headings, figures and notes, and Figtree for reading copy (The Two Hands Rule).",
+      "Do rest cards at a small tilt and straighten them on hover; use tape, white card stock and ruling for depth.",
+      "Do gate every animation behind `prefers-reduced-motion: no-preference`, and use the ease-out curve `cubic-bezier(0.23, 1, 0.32, 1)` for state changes."
+    ],
+    "donts": [
+      "Don't add green or yellow anywhere in the palette.",
+      "Don't use box-shadows; depth is paper, tilt and tape.",
+      "Don't put a crisp CSS border on a container or button, or use icon fonts, emoji or stock icon packs in place of doodles.",
+      "Don't fill a text block with peach or sky; the highlighter is a 0.62em band behind a phrase.",
+      "Don't drift toward the dark dev-portfolio, the brutalist grid, or the truck-art look.",
+      "Don't copy doodles from thedoodlelibrary.com; it is inspiration only."
+    ]
+  }
+}
