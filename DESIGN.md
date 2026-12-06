@@ -14,7 +14,7 @@ colors:
 typography:
   display:
     fontFamily: "Shantell Sans, Figtree, cursive"
-    fontSize: "clamp(3.25rem, 9vw, 5.5rem)"
+    fontSize: "clamp(2.75rem, 9vw, 5.5rem)"
     fontWeight: 600
     lineHeight: 1
     letterSpacing: "-0.02em"
@@ -164,13 +164,13 @@ A warm paper-and-ink palette with two pen colors and two pale props; neutrals do
 **Character:** Shantell reads as a confident felt-tip hand; Figtree is a friendly geometric sans that keeps long reading calm and professional.
 
 ### Hierarchy
-- **Display** (600, clamp(3.25rem, 9vw, 5.5rem), 1): the name in the hero, "Let's talk" in the contact section, and the 404 numeral (which goes to 700 and up to 14rem).
+- **Display** (600, clamp(2.75rem, 9vw, 5.5rem), 1): the name in the hero, "Let's talk" in the contact section, and the 404 numeral (which goes to 700 and up to 14rem).
 - **Headline** (600, clamp(2.25rem, 5.5vw, 3.75rem), 1.25): section titles, each with a coral squiggle drawn beneath.
 - **Title** (600, 1.875rem rising to 2.25rem at md, 1.25): case-study names; company and project names use the 1.5rem step.
 - **Figure** (700, 3rem rising to 3.75rem, 1): proof stats circled in pen; case-study metrics run larger (clamp(3.5rem, 8vw, 5rem)) under a highlighter band.
 - **Note** (400 to 600, 1.125rem to 1.25rem): handwritten asides, index-card module lists on a 2rem ruled line, buttons and the mobile menu.
 - **Lead** (600, 1.25rem rising to 1.5rem): the highlighted headline under the name.
-- **Body** (400, 1.125rem, 1.625): intros and case-study summaries, held to 54ch in the hero and `max-w-prose` elsewhere.
+- **Body** (400, 1.125rem, 1.625): intros and case-study summaries, held to 54ch everywhere.
 - **Label** (500, 0.875rem): tag and project-kind labels.
 
 ### Named Rules

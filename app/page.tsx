@@ -40,14 +40,14 @@ export default function Home() {
   return (
     <>
       <a
-        href="#work"
+        href="#main"
         className="sr-only z-50 rounded-md bg-ink px-4 py-2 font-semibold text-paper focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
       >
-        Skip to work
+        Skip to content
       </a>
       <SiteHeader />
 
-      <main>
+      <main id="main">
         <Hero />
         <Proof />
         <Work />
@@ -65,7 +65,7 @@ function Hero() {
   return (
     <section id="top" className="mx-auto grid max-w-6xl gap-14 px-5 pt-12 pb-20 md:grid-cols-12 md:gap-8 md:px-8 md:pt-20 md:pb-28">
       <div className="flex flex-col justify-center gap-6 md:col-span-7">
-        <h1 className="font-hand text-[clamp(3.25rem,9vw,5.5rem)] leading-[1] font-semibold tracking-[-0.02em]">
+        <h1 className="font-hand text-[clamp(2.75rem,9vw,5.5rem)] leading-[1] font-semibold tracking-[-0.02em]">
           Muhammad
           <br />
           <span className="relative inline-block">
@@ -96,7 +96,7 @@ function Hero() {
       </div>
 
       <div className="group relative mx-auto w-full max-w-[17rem] md:col-span-5 md:max-w-[20rem] md:self-center">
-        <div className="sketch rotate-2 p-3 pb-4 transition-transform duration-500 ease-out [--sketch-fill:white] group-hover:rotate-0">
+        <div className="sketch rotate-2 p-3 pb-4 transition-transform duration-500 ease-out [--sketch-fill:var(--color-card)] group-hover:rotate-0">
           <span aria-hidden="true" className="absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 -rotate-3 bg-sky/90 [filter:url(#rough)]" />
           <Image
             src={portrait}
@@ -202,7 +202,7 @@ function Tags({ items }: { items: string[] }) {
 
 function Points({ items }: { items: string[] }) {
   return (
-    <ul className="max-w-prose space-y-2.5">
+    <ul className="max-w-[54ch] space-y-2.5">
       {items.map((point) => (
         <li key={point} className="grid grid-cols-[1.5rem_1fr] items-baseline leading-relaxed">
           <Arrow className="size-4 translate-y-0.5 text-coral" />
@@ -224,7 +224,7 @@ const studyDoodle: Record<string, ComponentType<{ className?: string }>> = {
 function Work() {
   return (
     <section id="work" aria-labelledby="work-title" className="mx-auto max-w-6xl px-5 md:px-8">
-      <SectionHead id="work-title" title="Selected work" aside={`${caseStudies.length} projects`} />
+      <SectionHead id="work-title" title="Selected work" aside={`${caseStudies.length} case studies`} />
       <ol>
         {caseStudies.map((study, i) => (
           <CaseStudyRow key={study.title} study={study} tilt={i % 2 ? "rotate-1" : "-rotate-1"} />
@@ -248,7 +248,7 @@ function CaseStudyRow({ study, tilt }: { study: CaseStudy; tilt: string }) {
               {study.org} · <span className="tabular-nums">{study.period}</span>
             </p>
           </div>
-          <p className="max-w-prose text-lg leading-relaxed">{study.summary}</p>
+          <p className="max-w-[54ch] text-lg leading-relaxed">{study.summary}</p>
           {study.points.length > 0 && <Points items={study.points} />}
           <div className="mt-auto pt-2">
             <Tags items={study.stack} />
@@ -299,7 +299,7 @@ function SideProjects() {
         <SectionHead id="projects-title" title="Side projects" aside={`${projects.length} builds`} />
       </div>
       <p className="flex items-center gap-2 px-5 pb-5 font-hand text-graphite md:hidden">
-        Swipe for more <Arrow className="size-5" />
+        Scroll for more <Arrow className="size-5" />
       </p>
       <ul className="flex snap-x snap-mandatory scroll-px-5 gap-6 overflow-x-auto overscroll-x-contain px-5 pt-4 pb-6 md:grid md:grid-cols-3 md:gap-x-8 md:gap-y-12 md:overflow-visible md:px-0">
         {projects.map((project, i) => (
@@ -315,15 +315,15 @@ function ProjectCard({ project, tilt }: { project: Project; tilt: string }) {
     <li className="w-[80%] shrink-0 snap-start md:w-auto">
       <a href={project.link} target="_blank" rel="noreferrer" className="group flex h-full flex-col gap-4">
         <div
-          className={`sketch p-2.5 pb-3 transition-transform duration-300 ease-out [--sketch-fill:white] group-hover:-translate-y-1 group-hover:rotate-0 ${tilt}`}
+          className={`sketch p-2.5 pb-3 transition-transform duration-300 ease-out [--sketch-fill:var(--color-card)] group-hover:-translate-y-1 group-hover:rotate-0 ${tilt}`}
         >
           <span aria-hidden="true" className="absolute -top-2.5 left-1/2 z-10 h-5 w-16 -translate-x-1/2 rotate-2 bg-peach/80 [filter:url(#rough)]" />
           <Image
             src={project.image}
-            alt={`Screenshot of ${project.title}`}
+            alt=""
             placeholder="blur"
             sizes="(min-width: 768px) 33vw, 80vw"
-            className="aspect-[16/10] w-full object-cover object-top"
+            className="aspect-[16/10] w-full object-cover object-top outline -outline-offset-1 outline-black/10"
           />
         </div>
         <div className="flex items-start justify-between gap-3 px-1">
@@ -334,7 +334,7 @@ function ProjectCard({ project, tilt }: { project: Project; tilt: string }) {
         </div>
         <div className="flex min-w-0 items-center gap-3 px-1">
           <span className={`py-0.5 text-sm font-medium ${kindStyle[project.kind]}`}>{project.kind}</span>
-          <span className="truncate text-sm text-graphite">{project.label ?? hostOf(project.link)}</span>
+          <span className="text-sm text-graphite wrap-anywhere">{project.label ?? hostOf(project.link)}</span>
         </div>
       </a>
     </li>
@@ -344,7 +344,7 @@ function ProjectCard({ project, tilt }: { project: Project; tilt: string }) {
 function Experience() {
   return (
     <section id="experience" aria-labelledby="experience-title" className="mx-auto max-w-6xl px-5 md:px-8">
-      <SectionHead id="experience-title" title="Experience" aside="2023 — 2026" />
+      <SectionHead id="experience-title" title="Experience" aside="2023–2026" />
       <ol>
         {jobs.map((job) => (
           <li key={job.company}>
@@ -382,7 +382,7 @@ function Experience() {
           <p className="text-lg">{education.school}</p>
           <p className="text-graphite tabular-nums">{education.period}</p>
         </div>
-        <div className="sketch flex flex-col gap-5 p-6 md:col-span-7 md:p-8 [--sketch-fill:white]">
+        <div className="sketch flex flex-col gap-5 p-6 md:col-span-7 md:p-8 [--sketch-fill:var(--color-card)]">
           <h3 className="font-hand text-2xl font-semibold">Certifications</h3>
           <ul className="flex flex-col gap-3">
             {certifications.map((cert) => (
@@ -402,7 +402,7 @@ function Contact() {
   return (
     <section id="contact" aria-labelledby="contact-title" className="mx-auto max-w-6xl px-5 pt-28 pb-24 md:px-8 md:pt-40 md:pb-32">
       <div className="flex flex-col items-start gap-7">
-        <div className="flex items-end gap-4">
+        <div className="group flex items-end gap-4">
           <h2 id="contact-title" className="font-hand text-[clamp(3rem,9vw,5.5rem)] leading-none font-semibold tracking-[-0.02em]">
             Let&apos;s talk
           </h2>

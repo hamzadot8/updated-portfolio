@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const nav = [
   { href: "#work", label: "Work" },
@@ -12,16 +12,18 @@ const nav = [
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState<string | null>(null);
+  const toggleRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
-    const sections = nav
-      .map((item) => document.querySelector<HTMLElement>(item.href))
+    // The hero is watched too, so scrolling back to the top clears the current link.
+    const sections = ["#top", ...nav.map((item) => item.href)]
+      .map((href) => document.querySelector<HTMLElement>(href))
       .filter((el): el is HTMLElement => el !== null);
 
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          if (entry.isIntersecting) setActive(`#${entry.target.id}`);
+          if (entry.isIntersecting) setActive(entry.target.id === "top" ? null : `#${entry.target.id}`);
         }
       },
       // A section counts as current while it crosses the band just under the header.
@@ -34,7 +36,11 @@ export default function SiteHeader() {
 
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setOpen(false);
+      toggleRef.current?.focus();
+    };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
@@ -52,7 +58,7 @@ export default function SiteHeader() {
               key={item.href}
               href={item.href}
               aria-current={active === item.href ? "true" : undefined}
-              className="marker px-2 py-1 font-medium transition-[background-size,color] duration-200 ease-out [background-size:0%_0.62em] hover:text-pen aria-[current]:[background-size:100%_0.62em]"
+              className="marker px-2 py-1 font-medium transition-[background-size,color] duration-200 ease-out [background-size:0%_0.62em] hover:text-pen aria-[current]:underline aria-[current]:decoration-2 aria-[current]:underline-offset-4 aria-[current]:[background-size:100%_0.62em]"
             >
               {item.label}
             </a>
@@ -60,6 +66,7 @@ export default function SiteHeader() {
         </nav>
 
         <button
+          ref={toggleRef}
           type="button"
           className="sketch px-4 py-1.5 font-hand font-semibold md:hidden"
           aria-expanded={open}

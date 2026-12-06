@@ -66,7 +66,7 @@ export const caseStudies: CaseStudy[] = [
   {
     title: "Al Meera Retail OS",
     org: "Cowlar Design Studio",
-    period: "2025 — 2026",
+    period: "2025–2026",
     summary:
       "Enterprise retail platform for Al Meera, one of Qatar's largest retail chains. It runs e-commerce, fulfilment, commercial operations and in-store workflows.",
     points: [
@@ -81,7 +81,7 @@ export const caseStudies: CaseStudy[] = [
   {
     title: "Finger Verification SDK",
     org: "truID",
-    period: "2024 — 2025",
+    period: "2024–2025",
     summary:
       "Built truID's fingerprint verification SDK from scratch. It has now verified more than a million identities.",
     points: [],
@@ -91,7 +91,7 @@ export const caseStudies: CaseStudy[] = [
   {
     title: "iOS Identity Verification SDK",
     org: "truID",
-    period: "2024 — 2025",
+    period: "2024–2025",
     summary:
       "Developed and integrated an identity verification SDK that matches users against NADRA, Pakistan's national database.",
     points: ["Refactored the SDK for maintainability, making development about 50% faster."],
@@ -101,7 +101,7 @@ export const caseStudies: CaseStudy[] = [
   {
     title: "Askari Digital Onboarding",
     org: "truID",
-    period: "2024 — 2025",
+    period: "2024–2025",
     summary:
       "Launched Askari's digital onboarding app on the App Store, streamlining how new customers register.",
     points: [],
@@ -111,7 +111,7 @@ export const caseStudies: CaseStudy[] = [
   {
     title: "Video Surveillance Platform",
     org: "Sentinel AI",
-    period: "2023 — 2024",
+    period: "2023–2024",
     summary:
       "Web-based surveillance app with multi-stream rendering, dashboards and real-time alerts, plus face-recognition attendance.",
     points: [
@@ -164,7 +164,7 @@ export const jobs: Job[] = [
   {
     company: "Cowlar Design Studio",
     note: "Cowlar, YC W17",
-    roles: [{ title: "Polyglot Engineer", period: "Aug 2025 — Jun 2026" }],
+    roles: [{ title: "Polyglot Engineer", period: "Aug 2025 – Jun 2026" }],
     points: [
       "Built and scaled the Retail OS behind Al Meera's e-commerce, fulfilment and in-store operations.",
       "Shipped scale management, payment orchestration and a POS-integrated gift card platform.",
@@ -175,7 +175,7 @@ export const jobs: Job[] = [
   {
     company: "truID",
     location: "Islamabad",
-    roles: [{ title: "Software Engineer", period: "Jun 2024 — Aug 2025" }],
+    roles: [{ title: "Software Engineer", period: "Jun 2024 – Aug 2025" }],
     points: [
       "Built the iOS identity verification SDK, reaching 89% match accuracy with NADRA.",
       "Created the Finger Verification SDK, which has verified over 1 million identities.",
@@ -188,8 +188,8 @@ export const jobs: Job[] = [
     company: "Sentinel AI",
     location: "Islamabad · NSTP NUST",
     roles: [
-      { title: "Junior Full Stack Developer", period: "Sep 2023 — Feb 2024" },
-      { title: "Full Stack Developer Intern", period: "Jun 2023 — Aug 2023" },
+      { title: "Junior Full Stack Developer", period: "Sep 2023 – Feb 2024" },
+      { title: "Full Stack Developer Intern", period: "Jun 2023 – Aug 2023" },
     ],
     points: [
       "Built a video surveillance web app: React multi-stream dashboards, Node.js APIs and FastAPI for ML.",
@@ -204,7 +204,7 @@ export const jobs: Job[] = [
 export const education = {
   school: "National University of Sciences and Technology (NUST)",
   degree: "BS Computational Science",
-  period: "Sep 2022 — May 2026",
+  period: "Sep 2022 – May 2026",
 };
 
 export const certifications = [

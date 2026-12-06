@@ -1,6 +1,9 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
 import { Swoosh } from "@/components/Doodles";
+
+export const metadata: Metadata = { title: "Page not found · Muhammad Hamza" };
 
 export default function NotFound() {
   return (

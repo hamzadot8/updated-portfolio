@@ -21,5 +21,5 @@ export default function LocalTime() {
     () => null,
   );
 
-  return <time suppressHydrationWarning>{time ?? "--:--"} PKT</time>;
+  return <time className="tabular-nums" suppressHydrationWarning>{time ?? "--:--"} PKT</time>;
 }
