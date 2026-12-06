@@ -256,11 +256,11 @@ function CaseStudyRow({ study, tilt }: { study: CaseStudy; tilt: string }) {
         </div>
 
         <div
-          className={`group sketch index-card flex flex-col gap-4 self-start py-6 pr-6 pl-16 transition-transform duration-300 ease-out hover:rotate-0 md:col-span-5 md:pr-8 ${tilt}`}
+          className={`group sketch index-card flex flex-col gap-4 self-start py-6 pr-6 pl-14 transition-transform md:pl-16 duration-300 ease-out hover:rotate-0 md:col-span-5 md:pr-8 ${tilt}`}
         >
           <Doodle className="wiggle boil size-12 text-pen" />
           {study.modules ? (
-            <ul className="grid grid-cols-2 gap-x-4">
+            <ul className="grid grid-cols-1 gap-x-4 sm:grid-cols-2">
               {study.modules.map((m) => (
                 <li key={m} className="flex items-center gap-2 font-hand text-xl leading-8">
                   <Tick className="size-5 shrink-0 text-coral" />

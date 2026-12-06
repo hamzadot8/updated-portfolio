@@ -47,9 +47,20 @@ const jsonLd = {
   sameAs: [links.linkedin, links.github],
 };
 
+// Marks each .draw-on-view stroke with data-drawn the first time it is mostly visible.
+const drawOnView = `if ("IntersectionObserver" in window) {
+  document.documentElement.dataset.io = "";
+  addEventListener("DOMContentLoaded", () => {
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting) { e.target.setAttribute("data-drawn", ""); io.unobserve(e.target); }
+    }, { threshold: 0.6 });
+    document.querySelectorAll(".draw-on-view").forEach((el) => io.observe(el));
+  });
+}`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${figtree.variable} ${shantell.variable}`}>
+    <html lang="en" className={`${figtree.variable} ${shantell.variable}`} suppressHydrationWarning>
       <body>
         <script
           type="application/ld+json"
@@ -64,6 +75,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </filter>
           ))}
         </svg>
+        <script dangerouslySetInnerHTML={{ __html: drawOnView }} />
         {children}
       </body>
     </html>
