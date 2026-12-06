@@ -21,7 +21,7 @@ export const profile = {
 
 export const links = {
   linkedin: "https://www.linkedin.com/in/muhammad-hamza-hx2552",
-  github: "https://github.com/xwhiz",
+  github: "https://github.com/hamzadot8",
   email: `mailto:${profile.email}`,
 };
 

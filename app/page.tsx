@@ -420,7 +420,7 @@ function Contact() {
             <CopyEmail email={profile.email} />
           </span>
           <a href={links.github} target="_blank" rel="noreferrer" className="scribble-link font-semibold">
-            GitHub @xwhiz
+            GitHub @hamzadot8
           </a>
         </div>
       </div>
