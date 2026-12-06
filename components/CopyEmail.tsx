@@ -19,9 +19,9 @@ export default function CopyEmail({ email }: { email: string }) {
     <button
       type="button"
       onClick={copy}
-      className="label border-2 border-paper px-3 py-2 hover:bg-paper hover:text-ink"
+      className="sketch px-3 py-1 text-base font-semibold transition-colors duration-150 hover:[--sketch-fill:var(--color-peach)]"
     >
-      <span aria-live="polite">{copied ? "Copied ✓" : "Copy email"}</span>
+      <span aria-live="polite">{copied ? "Copied" : "Copy email"}</span>
     </button>
   );
 }

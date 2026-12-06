@@ -1,20 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo, IBM_Plex_Mono } from "next/font/google";
+import { Figtree, Shantell_Sans } from "next/font/google";
 
 import { links, profile, siteUrl } from "@/lib/data";
 
 import "./globals.css";
 
-const archivo = Archivo({
+const figtree = Figtree({
   subsets: ["latin"],
-  axes: ["wdth"],
-  variable: "--font-archivo",
+  variable: "--font-figtree",
 });
 
-const plexMono = IBM_Plex_Mono({
+const shantell = Shantell_Sans({
   subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-plex-mono",
+  axes: ["INFM"],
+  variable: "--font-shantell",
 });
 
 const title = `${profile.name} — ${profile.headline}`;
@@ -33,7 +32,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f1efe7",
+  themeColor: "#fbfaf7",
 };
 
 const jsonLd = {
@@ -50,12 +49,21 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${archivo.variable} ${plexMono.variable}`}>
+    <html lang="en" className={`${figtree.variable} ${shantell.variable}`}>
       <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        {/* Roughen any outline drawn through them so CSS lines read as pen strokes; three seeds let doodles "boil". */}
+        <svg aria-hidden="true" width="0" height="0" className="absolute">
+          {[7, 19, 31].map((seed, i) => (
+            <filter key={seed} id={i ? `rough-${i + 1}` : "rough"}>
+              <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed={seed} />
+              <feDisplacementMap in="SourceGraphic" scale="3.5" />
+            </filter>
+          ))}
+        </svg>
         {children}
       </body>
     </html>

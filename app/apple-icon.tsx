@@ -15,14 +15,14 @@ export default async function AppleIcon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: colors.ink,
-          color: colors.paper,
-          fontFamily: "Archivo Black",
+          background: colors.paper,
+          borderRadius: 0,
+          color: colors.ink,
+          fontFamily: "Shantell Sans",
           fontSize: 120,
-          letterSpacing: -4,
         }}
       >
-        H<span style={{ color: colors.signal }}>.</span>
+        H<span style={{ color: colors.coral }}>.</span>
       </div>
     ),
     { ...size, fonts: await ogFonts() },

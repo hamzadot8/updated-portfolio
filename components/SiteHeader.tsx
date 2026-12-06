@@ -40,25 +40,20 @@ export default function SiteHeader() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 border-b-2 border-ink bg-paper">
-      <div className="flex h-14 items-stretch justify-between">
-        <a
-          href="#top"
-          className="flex items-center gap-3 border-r-2 border-ink px-4 hover:bg-ink hover:text-paper md:px-6"
-        >
-          <span className="font-wide text-lg font-black leading-none">H.</span>
-          <span className="label hidden sm:inline">Muhammad Hamza</span>
+    <header className="sticky top-0 z-40 bg-paper/95">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 md:px-8">
+        <a href="#top" className="font-hand text-xl font-semibold transition-colors duration-150 hover:text-pen">
+          Muhammad Hamza
         </a>
 
-        <nav aria-label="Primary" className="hidden md:flex">
-          {nav.map((item, i) => (
+        <nav aria-label="Primary" className="hidden items-center gap-2 md:flex">
+          {nav.map((item) => (
             <a
               key={item.href}
               href={item.href}
               aria-current={active === item.href ? "true" : undefined}
-              className="group flex items-center gap-2 border-l-2 border-ink px-6 font-medium hover:bg-signal aria-[current]:bg-ink aria-[current]:text-paper aria-[current]:hover:bg-signal aria-[current]:hover:text-ink"
+              className="marker px-2 py-1 font-medium transition-[background-size,color] duration-200 ease-out [background-size:0%_0.62em] hover:text-pen aria-[current]:[background-size:100%_0.62em]"
             >
-              <span className="label text-mute group-hover:text-ink group-aria-[current]:text-signal">0{i + 1}</span>
               {item.label}
             </a>
           ))}
@@ -66,7 +61,7 @@ export default function SiteHeader() {
 
         <button
           type="button"
-          className="label border-l-2 border-ink px-5 hover:bg-ink hover:text-paper md:hidden"
+          className="sketch px-4 py-1.5 font-hand font-semibold md:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           onClick={() => setOpen((v) => !v)}
@@ -78,16 +73,15 @@ export default function SiteHeader() {
       <nav
         id="mobile-nav"
         aria-label="Primary"
-        className={`${open ? "block" : "hidden"} border-t-2 border-ink md:hidden`}
+        className={`${open ? "block" : "hidden"} border-b border-dashed border-graphite/50 bg-paper px-5 pb-4 md:hidden`}
       >
-        {nav.map((item, i) => (
+        {nav.map((item) => (
           <a
             key={item.href}
             href={item.href}
             onClick={() => setOpen(false)}
-            className="flex items-baseline gap-4 border-b-2 border-ink px-4 py-4 font-narrow text-4xl font-black uppercase last:border-b-0 active:bg-signal"
+            className="block py-3 font-hand text-3xl font-semibold active:text-pen"
           >
-            <span className="label text-mute">0{i + 1}</span>
             {item.label}
           </a>
         ))}

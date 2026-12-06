@@ -15,14 +15,14 @@ export default async function Icon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: colors.ink,
-          color: colors.paper,
-          fontFamily: "Archivo Black",
-          fontSize: 340,
-          letterSpacing: -12,
+          background: colors.paper,
+          borderRadius: 96,
+          color: colors.ink,
+          fontFamily: "Shantell Sans",
+          fontSize: 360,
         }}
       >
-        H<span style={{ color: colors.signal }}>.</span>
+        H<span style={{ color: colors.coral }}>.</span>
       </div>
     ),
     { ...size, fonts: await ogFonts() },
