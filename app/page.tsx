@@ -75,7 +75,7 @@ function Hero() {
         </h1>
         <div className="flex flex-col gap-1 pt-2">
           <p className="text-xl font-semibold md:text-2xl">
-            <span className="marker">{profile.headline}</span>
+            <span className="marker marker-in">{profile.headline}</span>
           </p>
           <p className="text-graphite">
             {profile.location} · <LocalTime />
@@ -95,9 +95,9 @@ function Hero() {
         </div>
       </div>
 
-      <div className="group relative mx-auto w-full max-w-[17rem] md:col-span-5 md:max-w-[20rem]">
+      <div className="group relative mx-auto w-full max-w-[17rem] md:col-span-5 md:max-w-[20rem] md:self-center">
         <div className="sketch rotate-2 p-3 pb-4 transition-transform duration-500 ease-out [--sketch-fill:white] group-hover:rotate-0">
-          <span aria-hidden="true" className="absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 -rotate-3 bg-sky/90" />
+          <span aria-hidden="true" className="absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 -rotate-3 bg-sky/90 [filter:url(#rough)]" />
           <Image
             src={portrait}
             alt="Portrait of Muhammad Hamza"
@@ -152,6 +152,7 @@ function Proof() {
       <dl className="grid grid-cols-2 gap-x-6 gap-y-12 py-14 md:grid-cols-4 md:py-16">
         {stats.map((s, i) => (
           <div key={s.label} className="flex flex-col items-center gap-3 text-center">
+            <dt className="order-2 max-w-[22ch] text-graphite">{s.label}</dt>
             <dd className="relative order-1 px-7 py-5 font-hand text-5xl leading-none font-bold md:text-6xl">
               {s.value}
               <Loop
@@ -159,7 +160,6 @@ function Proof() {
                 style={{ "--delay": `${200 + i * 150}ms` } as CSSProperties}
               />
             </dd>
-            <dt className="order-2 max-w-[22ch] text-graphite">{s.label}</dt>
           </div>
         ))}
       </dl>
@@ -192,7 +192,7 @@ function Tags({ items }: { items: string[] }) {
   return (
     <ul className="flex flex-wrap gap-2">
       {items.map((item) => (
-        <li key={item} className="rounded-full bg-paper-deep px-3 py-1 text-sm text-graphite">
+        <li key={item} className="sketch px-3 py-1 text-sm text-graphite [--sketch-color:color-mix(in_oklab,var(--color-graphite)_45%,transparent)]">
           {item}
         </li>
       ))}
@@ -256,13 +256,13 @@ function CaseStudyRow({ study, tilt }: { study: CaseStudy; tilt: string }) {
         </div>
 
         <div
-          className={`group sketch flex min-h-60 flex-col gap-6 self-start p-6 transition-transform duration-300 ease-out [--sketch-fill:white] hover:rotate-0 md:col-span-5 md:p-8 ${tilt}`}
+          className={`group sketch index-card flex flex-col gap-4 self-start py-6 pr-6 pl-16 transition-transform duration-300 ease-out hover:rotate-0 md:col-span-5 md:pr-8 ${tilt}`}
         >
-          <Doodle className="wiggle size-14 text-pen" />
+          <Doodle className="wiggle boil size-12 text-pen" />
           {study.modules ? (
-            <ul className="grid grid-cols-2 gap-x-4 gap-y-3">
+            <ul className="grid grid-cols-2 gap-x-4">
               {study.modules.map((m) => (
-                <li key={m} className="flex items-center gap-2 font-hand text-xl">
+                <li key={m} className="flex items-center gap-2 font-hand text-xl leading-8">
                   <Tick className="size-5 shrink-0 text-coral" />
                   {m}
                 </li>
@@ -274,7 +274,7 @@ function CaseStudyRow({ study, tilt }: { study: CaseStudy; tilt: string }) {
                 <p className="font-hand text-[clamp(3.5rem,8vw,5rem)] leading-none font-bold">
                   <span className="marker">{study.metric.value}</span>
                 </p>
-                <p className="text-lg text-graphite">{study.metric.label}</p>
+                <p className="font-hand text-lg leading-8 text-graphite">{study.metric.label}</p>
               </div>
             )
           )}
@@ -285,9 +285,9 @@ function CaseStudyRow({ study, tilt }: { study: CaseStudy; tilt: string }) {
 }
 
 const kindStyle: Record<Project["kind"], string> = {
-  Client: "bg-peach",
-  App: "bg-sky",
-  Concept: "border border-dashed border-graphite",
+  Client: "marker",
+  App: "marker [--marker:var(--color-sky)]",
+  Concept: "sketch px-2 [--sketch-color:var(--color-graphite)]",
 };
 
 const tilts = ["-rotate-1", "rotate-1", "rotate-[0.5deg]"];
@@ -317,7 +317,7 @@ function ProjectCard({ project, tilt }: { project: Project; tilt: string }) {
         <div
           className={`sketch p-2.5 pb-3 transition-transform duration-300 ease-out [--sketch-fill:white] group-hover:-translate-y-1 group-hover:rotate-0 ${tilt}`}
         >
-          <span aria-hidden="true" className="absolute -top-2.5 left-1/2 z-10 h-5 w-16 -translate-x-1/2 rotate-2 bg-peach/80" />
+          <span aria-hidden="true" className="absolute -top-2.5 left-1/2 z-10 h-5 w-16 -translate-x-1/2 rotate-2 bg-peach/80 [filter:url(#rough)]" />
           <Image
             src={project.image}
             alt={`Screenshot of ${project.title}`}
@@ -333,7 +333,7 @@ function ProjectCard({ project, tilt }: { project: Project; tilt: string }) {
           <Arrow className="mt-1 size-5 -rotate-45 text-coral transition-transform duration-200 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
         </div>
         <div className="flex min-w-0 items-center gap-3 px-1">
-          <span className={`rounded-full px-2.5 py-0.5 text-sm font-medium ${kindStyle[project.kind]}`}>{project.kind}</span>
+          <span className={`py-0.5 text-sm font-medium ${kindStyle[project.kind]}`}>{project.kind}</span>
           <span className="truncate text-sm text-graphite">{project.label ?? hostOf(project.link)}</span>
         </div>
       </a>

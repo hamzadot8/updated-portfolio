@@ -37,7 +37,7 @@ export function Loop(props: DoodleProps) {
   return (
     <Doodle viewBox="0 0 200 110" {...props}>
       <path
-        className="draw"
+        className="draw draw-on-view"
         pathLength={1}
         d="M150 12C120 2 52 4 24 24 2 40 6 76 40 92c34 16 104 14 132-6 22-16 22-50-4-68C146 6 90 4 60 12"
         strokeWidth={2.5}
@@ -66,7 +66,7 @@ export function Sparkle(props: DoodleProps) {
 export function Squiggle(props: DoodleProps) {
   return (
     <Doodle viewBox="0 0 120 16" {...props}>
-      <path d="M2 8c8-8 12 8 20 0s12 8 20 0 12 8 20 0 12 8 20 0 12 8 20 0 10 6 16 0" />
+      <path className="draw draw-on-view" pathLength={1} d="M2 8c8-8 12 8 20 0s12 8 20 0 12 8 20 0 12 8 20 0 12 8 20 0 10 6 16 0" />
     </Doodle>
   );
 }

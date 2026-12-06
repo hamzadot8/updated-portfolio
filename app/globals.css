@@ -81,6 +81,15 @@
   padding-inline: 0.12em;
 }
 
+/* Ruled index card: coral margin line and pale-blue ruling on white, all
+   drawn through the sketch outline's roughen filter. */
+@utility index-card {
+  --sketch-fill:
+    linear-gradient(90deg, transparent 3rem, color-mix(in oklab, var(--color-coral) 45%, transparent) 3rem calc(3rem + 1.5px), transparent 0),
+    repeating-linear-gradient(transparent 0 calc(2rem - 1px), color-mix(in oklab, var(--color-pen) 18%, transparent) calc(2rem - 1px) 2rem),
+    white;
+}
+
 /* Hand underline for links: a wavy stroke that settles flat on hover. */
 @utility scribble-link {
   text-decoration-line: underline;
@@ -118,6 +127,12 @@
   }
   66% {
     filter: url(#rough-3);
+  }
+}
+
+@keyframes marker-in {
+  from {
+    background-size: 0% 0.62em;
   }
 }
 
@@ -160,6 +175,19 @@
     stroke-dashoffset: 1;
     animation: draw 900ms var(--ease-out) forwards;
     animation-delay: var(--delay, 300ms);
+  }
+
+  /* Where supported, strokes below the fold draw as they scroll into view. */
+  @supports (animation-timeline: view()) {
+    .draw-on-view {
+      animation: draw linear both;
+      animation-timeline: view();
+      animation-range: entry 25% cover 40%;
+    }
+  }
+
+  .marker-in {
+    animation: marker-in 700ms var(--ease-out) 700ms both;
   }
 
   .boil {
